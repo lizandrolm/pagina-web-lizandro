@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lizandro – Arquitecto de Software, Desarrollador Senior y Consultor Tecnológico. Soluciones escalables, seguras y de alto rendimiento para empresas que buscan crecer.">
+    <meta name="keywords" content="desarrollo software, consultoría tecnológica, arquitectura sistemas, automatización, programación, VPS, Node.js, Python">
+    <meta name="author" content="Lizandro">
+    <meta property="og:title" content="Lizandro | Software Architect & Tech Consultant">
+    <meta property="og:description" content="Transformando ideas complejas en sistemas escalables, seguros y de alto rendimiento.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta name="theme-color" content="#00d4ff">
+    <meta name="robots" content="index, follow">
+
+    <title>Lizandro | Software Architect & Tech Consultant</title>
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav id="navbar" role="navigation" aria-label="Navegación principal">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo" aria-label="Inicio">
+                <span class="logo-bracket">&lt;</span><span class="logo-name">Lizandro</span><span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#about" role="menuitem">Sobre mí</a></li>
+                <li role="none"><a href="#services" role="menuitem">Servicios</a></li>
+                <li role="none"><a href="#clients" role="menuitem">Clientes</a></li>
+                <li role="none"><a href="#news" role="menuitem">Noticias</a></li>
+                <li role="none"><a href="#contact" class="nav-cta" role="menuitem">Contacto</a></li>
+            </ul>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="hero" aria-label="Presentación principal">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge reveal">
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <span>Disponible para nuevos proyectos</span>
+                </div>
+
+                <h1 class="hero-title reveal">
+                    Hola, soy <span class="gradient-text">Lizandro</span>
+                </h1>
+
+                <div class="hero-subtitle reveal" aria-live="polite">
+                    <span class="typing-prefix">Especialista en </span><span class="typing-text" id="typingText"></span><span class="typing-cursor" aria-hidden="true">|</span>
+                </div>
+
+                <p class="hero-description reveal">
+                    Arquitecto de soluciones tecnológicas con más de 10 años transformando ideas complejas en sistemas escalables, seguros y de alto rendimiento.
+                </p>
+
+                <div class="hero-actions reveal">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        Iniciar Proyecto
+                    </a>
+                    <a href="#services" class="btn btn-outline">
+                        <i class="fas fa-rocket" aria-hidden="true"></i>
+                        Ver Servicios
+                    </a>
+                </div>
+
+                <div class="hero-stats reveal" aria-label="Estadísticas profesionales">
+                    <div class="stat">
+                        <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Años de experiencia</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="80">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Proyectos completados</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="40">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Clientes satisfechos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal" aria-hidden="true">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dot red"></div>
+                        <div class="window-dot yellow"></div>
+                        <div class="window-dot green"></div>
+                        <span class="window-title">lizandro.ts</span>
+                    </div>
+                    <div class="code-content">
+<pre><code><span class="c-keyword">const</span> <span class="c-var">lizandro</span> = {
+  <span class="c-prop">role</span>: <span class="c-string">"Senior Software Architect"</span>,
+  <span class="c-prop">focus</span>: [
+    <span class="c-string">"Scalability"</span>,
+    <span class="c-string">"Security"</span>,
+    <span class="c-string">"Clean Code"</span>
+  ],
+  <span class="c-prop">experience</span>: <span class="c-number">10</span> + <span class="c-string">" years"</span>,
+  <span class="c-prop">available</span>: <span class="c-keyword">true</span>,
+
+  <span class="c-prop">solve</span>: (<span class="c-param">problem</span>) <span class="c-keyword">=&gt;</span> {
+    <span class="c-keyword">return</span> <span class="c-var">lizandro</span>
+      .<span class="c-method">analyze</span>()
+      .<span class="c-method">architect</span>()
+      .<span class="c-method">deliver</span>();
+  }
+};</code></pre>
+                    </div>
+                </div>
+
+                <div class="floating-cards" aria-hidden="true">
+                    <div class="float-card card-1">
+                        <i class="fas fa-shield-halved"></i>
+                        <span>Security First</span>
+                    </div>
+                    <div class="float-card card-2">
+                        <i class="fas fa-bolt"></i>
+                        <span>High Performance</span>
+                    </div>
+                    <div class="float-card card-3">
+                        <i class="fas fa-infinity"></i>
+                        <span>Scalable Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll hacia abajo">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </a>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="section" aria-label="Sobre mí">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Sobre mí</span>
+                <h2 class="section-title">Más que código,<br><span class="gradient-text">soluciones que escalan</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p class="about-lead">
+                        Soy un ingeniero de software apasionado por construir sistemas que resuelven problemas reales a escala. Mi enfoque combina la visión estratégica de un arquitecto con la precisión técnica de un desarrollador senior.
+                    </p>
+                    <p>
+                        Con más de una década de experiencia en el ecosistema tecnológico latinoamericano e internacional, he liderado proyectos de transformación digital en empresas de múltiples industrias, desde startups hasta corporaciones.
+                    </p>
+
+                    <div class="philosophy-box">
+                        <i class="fas fa-quote-left" aria-hidden="true"></i>
+                        <blockquote>
+                            "El mejor código es el que no necesitas escribir. El segundo mejor, el que cualquier desarrollador puede entender a las 2am."
+                        </blockquote>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>Arquitectura de microservicios y sistemas distribuidos</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>Especialista en seguridad y hardening de aplicaciones</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>Liderazgo técnico de equipos de desarrollo</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>Consultoría en transformación digital empresarial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-skills reveal">
+                    <h3>Stack Tecnológico</h3>
+                    <div class="skill-categories">
+                        <div class="skill-category">
+                            <h4><i class="fas fa-server" aria-hidden="true"></i> Backend</h4>
+                            <div class="skill-tags">
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Go</span>
+                                <span class="tag">Java</span>
+                                <span class="tag">REST / GraphQL</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-layer-group" aria-hidden="true"></i> Frontend</h4>
+                            <div class="skill-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Next.js</span>
+                                <span class="tag">HTML5/CSS3</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-database" aria-hidden="true"></i> Bases de Datos</h4>
+                            <div class="skill-tags">
+                                <span class="tag">PostgreSQL</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Redis</span>
+                                <span class="tag">SQLite</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-cloud" aria-hidden="true"></i> DevOps & Cloud</h4>
+                            <div class="skill-tags">
+                                <span class="tag">Docker</span>
+                                <span class="tag">Kubernetes</span>
+                                <span class="tag">AWS / GCP</span>
+                                <span class="tag">Linux</span>
+                                <span class="tag">Nginx</span>
+                                <span class="tag">CI/CD</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline-section reveal">
+                <h3 class="timeline-title">Trayectoria Profesional</h3>
+                <div class="timeline" role="list">
+                    <div class="timeline-item" role="listitem">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2022 – Presente</span>
+                            <h4>Arquitecto de Software Senior</h4>
+                            <p>Liderazgo técnico en proyectos de transformación digital para empresas multinacionales. Diseño de arquitecturas cloud-native escalables y sistemas de misión crítica.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" role="listitem">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2018 – 2022</span>
+                            <h4>Lead Developer & Tech Consultant</h4>
+                            <p>Consultoría tecnológica y desarrollo de soluciones enterprise para los sectores financiero, salud y logística a nivel regional.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" role="listitem">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2014 – 2018</span>
+                            <h4>Full Stack Developer</h4>
+                            <p>Desarrollo de aplicaciones web y móviles para startups y empresas medianas. Especialización en arquitecturas de alta disponibilidad y rendimiento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section id="services" class="section section-alt" aria-label="Servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Servicios</span>
+                <h2 class="section-title">Lo que puedo<br><span class="gradient-text">hacer por ti</span></h2>
+                <p class="section-desc">Soluciones tecnológicas adaptadas a los retos reales de tu negocio</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-code"></i></div>
+                    <h3>Desarrollo de Software</h3>
+                    <p>Construcción de aplicaciones web y móviles robustas, escalables y de alto rendimiento. Desde MVP hasta sistemas enterprise.</p>
+                    <ul class="service-list">
+                        <li>Aplicaciones web full-stack</li>
+                        <li>APIs RESTful y GraphQL</li>
+                        <li>Sistemas de alta disponibilidad</li>
+                        <li>Microservicios y arquitecturas modernas</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">Solicitar <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Consultoría Tecnológica</h3>
+                    <p>Asesoramiento estratégico para tomar decisiones tecnológicas correctas que impulsen el crecimiento real de tu empresa.</p>
+                    <ul class="service-list">
+                        <li>Auditoría tecnológica</li>
+                        <li>Roadmap y selección de stack</li>
+                        <li>Optimización de procesos</li>
+                        <li>Evaluación de riesgos técnicos</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">Solicitar <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal service-featured">
+                    <div class="service-badge">Popular</div>
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-network-wired"></i></div>
+                    <h3>Integraciones Empresariales</h3>
+                    <p>Conecta tus sistemas, plataformas y herramientas para crear un ecosistema tecnológico unificado y eficiente.</p>
+                    <ul class="service-list">
+                        <li>Integraciones API third-party</li>
+                        <li>ERP / CRM / E-commerce</li>
+                        <li>Pasarelas de pago</li>
+                        <li>Sincronización de datos en tiempo real</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">Solicitar <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-robot"></i></div>
+                    <h3>Automatización de Procesos</h3>
+                    <p>Elimina tareas repetitivas y optimiza flujos de trabajo con soluciones de automatización inteligente.</p>
+                    <ul class="service-list">
+                        <li>RPA y scripts avanzados</li>
+                        <li>Pipelines de datos</li>
+                        <li>Workflows automatizados</li>
+                        <li>Notificaciones y alertas inteligentes</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">Solicitar <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-sitemap"></i></div>
+                    <h3>Arquitectura de Sistemas</h3>
+                    <p>Diseño de arquitecturas sólidas que soportan el crecimiento de tu empresa sin comprometer rendimiento ni seguridad.</p>
+                    <ul class="service-list">
+                        <li>Arquitectura cloud-native</li>
+                        <li>Diseño de microservicios</li>
+                        <li>Bases de datos distribuidas</li>
+                        <li>Infraestructura como código (IaC)</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">Solicitar <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-headset"></i></div>
+                    <h3>Soporte Técnico Especializado</h3>
+                    <p>Resolución de problemas críticos, optimización de sistemas existentes y mantenimiento preventivo de infraestructura.</p>
+                    <ul class="service-list">
+                        <li>Diagnóstico y troubleshooting</li>
+                        <li>Optimización de rendimiento</li>
+                        <li>Seguridad y hardening</li>
+                        <li>Monitoreo y alertas proactivas</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">Solicitar <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CLIENTS ==================== -->
+    <section id="clients" class="section" aria-label="Clientes y testimonios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Clientes</span>
+                <h2 class="section-title">Empresas que<br><span class="gradient-text">confían en mí</span></h2>
+            </div>
+
+            <div class="logos-track reveal" aria-label="Empresas clientes">
+                <div class="logos-scroll" aria-hidden="true">
+                    <div class="client-logo"><i class="fas fa-building"></i><span>TechCorp</span></div>
+                    <div class="client-logo"><i class="fas fa-hospital"></i><span>HealthSys</span></div>
+                    <div class="client-logo"><i class="fas fa-university"></i><span>FinanceGroup</span></div>
+                    <div class="client-logo"><i class="fas fa-shopping-cart"></i><span>RetailMax</span></div>
+                    <div class="client-logo"><i class="fas fa-truck"></i><span>LogiTech</span></div>
+                    <div class="client-logo"><i class="fas fa-graduation-cap"></i><span>EduPlatform</span></div>
+                    <div class="client-logo"><i class="fas fa-industry"></i><span>InnovateCo</span></div>
+                    <div class="client-logo"><i class="fas fa-chart-line"></i><span>GrowthLabs</span></div>
+                    <!-- Duplicates for infinite loop -->
+                    <div class="client-logo"><i class="fas fa-building"></i><span>TechCorp</span></div>
+                    <div class="client-logo"><i class="fas fa-hospital"></i><span>HealthSys</span></div>
+                    <div class="client-logo"><i class="fas fa-university"></i><span>FinanceGroup</span></div>
+                    <div class="client-logo"><i class="fas fa-shopping-cart"></i><span>RetailMax</span></div>
+                    <div class="client-logo"><i class="fas fa-truck"></i><span>LogiTech</span></div>
+                    <div class="client-logo"><i class="fas fa-graduation-cap"></i><span>EduPlatform</span></div>
+                    <div class="client-logo"><i class="fas fa-industry"></i><span>InnovateCo</span></div>
+                    <div class="client-logo"><i class="fas fa-chart-line"></i><span>GrowthLabs</span></div>
+                </div>
+            </div>
+
+            <div class="testimonials">
+                <article class="testimonial-card reveal">
+                    <div class="stars" aria-label="5 estrellas"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <blockquote>"Lizandro transformó completamente nuestra infraestructura tecnológica. El resultado superó todas nuestras expectativas en términos de rendimiento y seguridad. Redujo los tiempos de respuesta en un 60%."</blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">CG</div>
+                        <div><strong>Carlos García</strong><span>CTO, TechCorp S.A.</span></div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card reveal">
+                    <div class="stars" aria-label="5 estrellas"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <blockquote>"Profesionalismo excepcional. Entregó una solución de integración que redujo nuestros tiempos de procesamiento en un 70%. Definitivamente volvería a contratar sus servicios."</blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">MR</div>
+                        <div><strong>María Rodríguez</strong><span>Directora de Tecnología, FinanceGroup</span></div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card reveal">
+                    <div class="stars" aria-label="5 estrellas"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <blockquote>"Su capacidad para entender el negocio y traducirlo en soluciones técnicas precisas es notable. La automatización que implementó nos ahorró más de 200 horas mensuales de trabajo manual."</blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">AP</div>
+                        <div><strong>Ana Pérez</strong><span>CEO, RetailMax</span></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== NEWS ==================== -->
+    <section id="news" class="section section-alt" aria-label="Noticias tecnológicas">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Tech News</span>
+                <h2 class="section-title">Últimas noticias<br><span class="gradient-text">en tecnología</span></h2>
+                <p class="section-desc">Las tendencias más importantes del mundo tech actualizadas automáticamente</p>
+            </div>
+
+            <div class="news-grid" id="newsGrid" aria-live="polite" aria-label="Noticias">
+                <div class="news-loading" aria-busy="true">
+                    <div class="spinner" aria-hidden="true"></div>
+                    <span>Cargando noticias...</span>
+                </div>
+            </div>
+
+            <div class="news-footer reveal">
+                <button class="btn btn-outline" id="loadMoreNews">
+                    <i class="fas fa-sync-alt" aria-hidden="true"></i>
+                    Cargar más noticias
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SOCIAL ==================== -->
+    <section id="social" class="section" aria-label="Redes sociales">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Redes Sociales</span>
+                <h2 class="section-title">Sígueme en<br><span class="gradient-text">redes sociales</span></h2>
+                <p class="section-desc">Contenido tecnológico, tips de programación y reflexiones sobre el mundo digital</p>
+            </div>
+
+            <div class="social-grid reveal">
+                <a href="#" class="social-card tiktok" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Lizandro">
+                    <div class="social-icon" aria-hidden="true"><i class="fab fa-tiktok"></i></div>
+                    <div class="social-info">
+                        <h3>TikTok</h3>
+                        <p>@lizandro.dev</p>
+                        <span class="social-desc">Tips de programación en formato corto</span>
+                    </div>
+                    <i class="fas fa-external-link-alt social-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" class="social-card facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Lizandro">
+                    <div class="social-icon" aria-hidden="true"><i class="fab fa-facebook-f"></i></div>
+                    <div class="social-info">
+                        <h3>Facebook</h3>
+                        <p>/lizandro.dev</p>
+                        <span class="social-desc">Comunidad tecnológica y recursos</span>
+                    </div>
+                    <i class="fas fa-external-link-alt social-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" class="social-card instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Lizandro">
+                    <div class="social-icon" aria-hidden="true"><i class="fab fa-instagram"></i></div>
+                    <div class="social-info">
+                        <h3>Instagram</h3>
+                        <p>@lizandro.dev</p>
+                        <span class="social-desc">Behind the scenes y lifestyle tech</span>
+                    </div>
+                    <i class="fas fa-external-link-alt social-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" class="social-card twitter" target="_blank" rel="noopener noreferrer" aria-label="X Twitter de Lizandro">
+                    <div class="social-icon" aria-hidden="true"><i class="fab fa-x-twitter"></i></div>
+                    <div class="social-info">
+                        <h3>X (Twitter)</h3>
+                        <p>@lizandro_dev</p>
+                        <span class="social-desc">Opiniones tech, hilos y debates</span>
+                    </div>
+                    <i class="fas fa-external-link-alt social-arrow" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section section-alt" aria-label="Formulario de contacto">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Contacto</span>
+                <h2 class="section-title">¿Listo para<br><span class="gradient-text">empezar?</span></h2>
+                <p class="section-desc">Cuéntame sobre tu proyecto y exploremos cómo puedo ayudarte</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:lizandrolm@gmail.com">lizandrolm@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">Enviar mensaje directo</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Disponibilidad</h4>
+                            <span>Lun – Vie: 8:00 AM – 6:00 PM</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <span>Latinoamérica · Trabajo remoto global</span>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        Chatea por WhatsApp
+                    </a>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm" novalidate aria-label="Formulario de contacto">
+                    <div class="form-group">
+                        <label for="name">Nombre completo <span aria-hidden="true">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Tu nombre completo" required maxlength="100" autocomplete="name">
+                        <span class="field-error" id="nameError" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required maxlength="254" autocomplete="email">
+                        <span class="field-error" id="emailError" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Servicio de interés</label>
+                        <select id="service" name="service" autocomplete="off">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="desarrollo">Desarrollo de Software</option>
+                            <option value="consultoria">Consultoría Tecnológica</option>
+                            <option value="integraciones">Integraciones Empresariales</option>
+                            <option value="automatizacion">Automatización de Procesos</option>
+                            <option value="arquitectura">Arquitectura de Sistemas</option>
+                            <option value="soporte">Soporte Técnico</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje <span aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" placeholder="Cuéntame sobre tu proyecto, problema o necesidad..." rows="5" required maxlength="2000"></textarea>
+                        <span class="field-error" id="messageError" role="alert"></span>
+                        <span class="char-count" id="charCount">0 / 2000</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        <span>Enviar Mensaje</span>
+                    </button>
+
+                    <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo" aria-label="Inicio">
+                        <span class="logo-bracket">&lt;</span><span class="logo-name">Lizandro</span><span class="logo-bracket">/&gt;</span>
+                    </a>
+                    <p>Ingeniero de software apasionado por construir el futuro digital con código limpio, sistemas escalables y soluciones que perduran en el tiempo.</p>
+                    <div class="footer-socials" aria-label="Redes sociales">
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="X Twitter"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <nav class="footer-links" aria-label="Navegación footer">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#about">Sobre mí</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#clients">Clientes</a></li>
+                        <li><a href="#news">Noticias</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-links" aria-label="Servicios footer">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#services">Desarrollo de Software</a></li>
+                        <li><a href="#services">Consultoría Tecnológica</a></li>
+                        <li><a href="#services">Integraciones</a></li>
+                        <li><a href="#services">Automatización</a></li>
+                        <li><a href="#services">Arquitectura</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-counter" aria-label="Contador de visitas">
+                    <h4>Visitas al sitio</h4>
+                    <div class="visit-counter" id="visitCounter">
+                        <i class="fas fa-eye" aria-hidden="true"></i>
+                        <div>
+                            <span class="counter-number" id="counterNumber" aria-live="polite">---</span>
+                            <span class="counter-label">visitantes totales</span>
+                        </div>
+                    </div>
+                    <div class="counter-today">
+                        <span>Hoy: </span><span id="counterToday" aria-live="polite">---</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Lizandro. Todos los derechos reservados.</p>
+                <p>Diseñado y desarrollado con <i class="fas fa-heart" aria-hidden="true"></i> y mucho café</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver al inicio">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
